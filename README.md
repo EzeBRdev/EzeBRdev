@@ -4,15 +4,6 @@ Crio jogos, ferramentas e automações com IA, do Brasil para a web.
 
 ## Projetos em destaque
 
-### 🎮 Ester Guys Pro
-
-Jogo 3D de obstáculos no navegador, com multiplayer por salas.
-
-- [Repositório do Ester Guys Pro](https://github.com/EzeBRdev/ester-guys-pro)
-- [Jogar no navegador](https://ezebrdev.github.io/ester-guys-pro/)
-
-No link público você joga contra bots; o multiplayer por salas roda com o servidor Node do projeto.
-
 ### 🌱 Contribuições open source
 
 Contribuições e PRs em projetos de outras pessoas:
@@ -36,4 +27,4 @@ Vídeos e Shorts sobre tecnologia, jogos e automações no canal NEXUS:
 
 ---
 
-Teste o Ester Guys Pro no navegador e acompanhe o canal NEXUS. 🚀
+Veja as contribuições open source e acompanhe o canal NEXUS. 🚀
