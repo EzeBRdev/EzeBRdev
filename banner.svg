@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0b1226"/><stop offset=".55" stop-color="#123a6d"/><stop offset="1" stop-color="#0b7a4b"/></linearGradient></defs>
+<rect width="1200" height="220" rx="24" fill="url(#g)"/>
+<g fill="none" stroke="#7ee787" stroke-width="3" opacity=".8">
+<path d="M60 160 H260 L320 100 H520"><animate attributeName="stroke-dasharray" values="0 600;600 0;0 600" dur="5s" repeatCount="indefinite"/></path>
+<path d="M680 60 H900 L960 120 H1140"><animate attributeName="stroke-dasharray" values="600 0;0 600;600 0" dur="5s" repeatCount="indefinite"/></path>
+</g>
+<circle cx="260" cy="160" r="7" fill="#ffd43b"><animate attributeName="r" values="5;9;5" dur="1.6s" repeatCount="indefinite"/></circle>
+<circle cx="960" cy="120" r="7" fill="#ffd43b"><animate attributeName="r" values="9;5;9" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="600" y="100" text-anchor="middle" font-family="Verdana,sans-serif" font-size="54" font-weight="bold" fill="#ffffff">EzeBRdev</text>
+<text x="600" y="145" text-anchor="middle" font-family="Verdana,sans-serif" font-size="24" fill="#dbeafe">jogos · ferramentas · automações com IA · open source</text>
+<rect x="470" y="165" width="260" height="6" rx="3" fill="#ffd43b"><animate attributeName="width" values="60;260;60" dur="3s" repeatCount="indefinite"/><animate attributeName="x" values="570;470;570" dur="3s" repeatCount="indefinite"/></rect>
+</svg>
