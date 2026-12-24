@@ -1,37 +1,35 @@
-# Olá, eu sou o EzeBRdev
+<p align="center"><img src="banner.svg" alt="EzeBRdev — jogos, ferramentas e automações com IA" width="100%"></p>
 
-Crio jogos, ferramentas e automações com IA, do Brasil para a web.
+# Olá, eu sou o EzeBRdev 👋
 
-## Projetos em destaque
+Desenvolvedor brasileiro criando **jogos, ferramentas e automações com IA** — do Termux no celular a TVs antigas, sempre com código aberto e teste de verdade.
 
-### 🔍 APK Insight BR
+## 🚀 Projetos em destaque
 
-[APK Insight BR](https://github.com/EzeBRdev/apk-insight-br) — análise
-estática defensiva de APKs no Termux, sem root e em português, com nota de
-risco das permissões e relatório HTML offline. Projeto derivado do
-ReaDroid (licença MIT), com marca e recursos próprios.
+### 🔍 [APK Insight BR](https://github.com/EzeBRdev/apk-insight-br)
+Análise estática defensiva de APKs no **Termux, sem root e em português**: nota de risco das permissões e relatório HTML offline. Derivado do ReaDroid (MIT), com marca e recursos próprios.
 
-### 🌱 Contribuições open source
+### 📺 Player para TV antiga
+Trabalho com player para Smart TVs Samsung Orsay (hardware antigo), interface em português e controle remoto — listas sempre do próprio usuário, sem conteúdo embutido.
 
-Contribuições e PRs em projetos de outras pessoas:
+### 🛠️ Ferramentas Termux/Linux
+Utilitários leves para Android/Termux e Linux: análise de APK, automação e edição de projetos, pensados para aparelho simples.
 
-- [ReaDroid](https://github.com/EzeBRdev/ReaDroid) — fork para contribuição/PR em projeto open source.
-- [saimo-orsay](https://github.com/EzeBRdev/saimo-orsay) — fork para contribuição/PR em projeto open source.
+## 🌱 Contribuições open source
 
-### 📺 Canal NEXUS
+PRs abertas em dezembro de 2026, aguardando revisão dos mantenedores:
 
-Vídeos e Shorts sobre tecnologia, jogos e automações no canal NEXUS:
+- **ReaDroid** — [correção dos testes do banner e import opcional](https://github.com/Mcsd7/ReaDroid/pull/16) · [rebuild com `--use-aapt2` e fallback](https://github.com/Mcsd7/ReaDroid/pull/17)
+- **saimo-orsay** — [agrupamento de episódios M3U sem group-title](https://github.com/vtzindelas633-jpg/saimo-orsay/pull/3)
 
-- [youtube.com/@NexusTecnologiaBR](https://www.youtube.com/@NexusTecnologiaBR)
+## 🤖 Como eu trabalho
 
-## Tecnologias
+Uso uma **equipe de IAs** como método: várias IAs revisam, criticam e testam antes de qualquer entrega — e nada é dado como pronto sem prova (teste rodando, número medido, aparelho real quando é o caso).
 
-- JavaScript · Three.js · Node.js
-- Python
-- Android / Termux
-- BrightScript / Roku
-- Automações com IA
+## 📺 Canal NEXUS
 
----
+Vídeos e Shorts de tecnologia, jogos e automações: [youtube.com/@NexusTecnologiaBR](https://www.youtube.com/@NexusTecnologiaBR)
 
-Veja as contribuições open source e acompanhe o canal NEXUS. 🚀
+## 🧰 Tecnologias
+
+`JavaScript` · `Python` · `Node.js` · `Three.js` · `Android/Termux` · `Linux` · `BrightScript/Roku` · `Automações com IA`
